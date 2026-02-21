@@ -74,9 +74,6 @@ Returns total registered members.
 
 ---
 
-## Author
-
-Nimra
 
 ## Author
 
